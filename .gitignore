@@ -1,0 +1,71 @@
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+ai_copilot/
+ai_copilot_312/
+
+# Dataset files and generated data
+data/raw/
+data/uploads/
+data/processed/
+data/chroma_db/
+backend/data/
+
+# Generated ML models and artifacts
+models/
+backend/models/
+
+# Generated visualizations
+data/Figure_*.png
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+
+# Python environments
+ai_copilot/
+ai_copilot_312/
+venv/
+.venv/
+
+# Python cache
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node dependencies and builds
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Generated data
+data/uploads/
+data/raw/
+data/processed/
+data/chroma_db/
+data/Figure_*.png
+backend/data/chroma_db/
+
+# Generated models
+models/
+backend/models/
+
+# IDE
+.vscode/
